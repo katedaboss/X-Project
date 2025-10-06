@@ -1,0 +1,238 @@
+div{
+  color: white;
+  font-family: arial;
+  font-size: 15px;
+}
+.middle-section{
+  display: flex;
+  flex-direction: column;
+  padding: 5px 10px 10px 10px;
+  border-color: gray;
+  border-right-style: solid;
+  border-right-width: 1px;
+}
+.header{
+  display: flex;
+  align-items: center;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: black;
+  font-size: 14px;
+  justify-content: space-between;
+  padding: 7px;
+}
+.left-header{
+  display: flex;
+  align-items: center;
+  width: 90px;
+}
+.right-header{
+  display: flex;
+  align-items: center;
+}
+.back-icon{
+  vertical-align: middle;
+  width: 30px;
+  height: 30px;
+  margin-right: 20px;
+}
+.post-top{
+  font-size: 19px;
+  font-weight: bold;
+  color: white;
+}
+.filter{
+  height: 20px;
+  width: 20px;
+}
+.reply{
+  background-color: black;
+  border-width: 1px;
+  border-style: solid;
+  border-color: white;
+  padding: 7px 14px 7px 14px;
+  border-radius: 16px;
+  color: white;
+  margin-right: 10px;
+  font-weight: bold;
+}
+.post-header{
+  display: flex;
+  flex-direction: row;
+  background-color: black;
+  justify-content: space-between;
+  align-items: start;
+  margin-top: 5px;
+}
+.left-post-header{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 50px;
+}
+.author-pic-con{
+  height: 40px;
+}
+.author-pic{
+  width: 40px;
+  height: 40px;
+  border-radius: 25px;
+  margin-right: 5px;
+  object-fit: cover;
+}
+.author-names{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.name-flex{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.name{
+  font-weight: bold;
+}
+.verification-badge-con{
+  height: 15px;
+  margin-left: 2px;
+}
+.verification-badge{
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+}
+.username{
+  color: rgb(100, 100, 100);
+  font-size: 13px;
+  width: 153px;
+  margin-top: 1px;
+}
+.right-post-header{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+}
+.subscribe-button-con{
+  margin-right: 5px;
+}
+.subscribe-button{
+  background-color: white;
+  color: black;
+  border-width: 0;
+  border-radius: 20px;
+  padding: 6px 15px 6px 15px;
+}
+.grok-post-con{
+  height: 32px;
+  margin-right: 5px;
+}
+.grok-post{
+  width: 32px;
+  height: 32px;
+}
+.three-post-con{
+  height: 20px;
+}
+.three-post{
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+}
+.post-content{
+  margin-top: 10px;
+}
+.line1{
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+.line3{
+  margin-bottom: 20px;
+}
+.line5{
+  margin-bottom: 20px;
+}
+.line6{
+  margin-bottom: 20px;
+}
+.line8{
+  margin-bottom: 20px;
+}
+.line9{
+  margin-bottom: 20px;
+}
+.line11{
+  margin-bottom: 20px;
+}
+.line12{
+  color: rgb(158, 158, 158);
+}
+.post-date{
+  font-size: 13px;
+  margin-top: 25px;
+  color: gray;
+}
+.post-views{
+  font-weight: bold;
+  color: white;
+}
+.post-engagement{
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-width: 1px;
+  border-top-style: solid;
+  border-bottom-style: solid;
+  border-top-color: rgb(140, 140, 140);
+  border-bottom-color: rgb(140, 140, 140);;
+  height: 50px;
+}
+.comment-icon-con,
+.repost-icon-con,
+.like-icon-con,
+.bookmark-icon-con,
+.upload-icon-con{
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
+.comment-icon,
+.repost-icon,
+.like-icon,
+.bookmark-icon,
+.upload-icon{
+  height: 17px;
+  width: 17px;
+  margin-right: 5px;
+}
+.reply-section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-width: 1px;
+  border-top-style: solid;
+  border-bottom-style: solid;
+  border-top-color: rgb(140, 140, 140);
+  border-bottom-color: rgb(140, 140, 140);;
+  height: 70px;
+}
+.reply-flex{
+  display: flex;
+  align-items: center;
+}
+.reply-section button{
+  background-color: white;
+  border-width: 1px;
+  border-style: solid;
+  border-color: white;
+  padding: 6px 16px 6px 16px;
+  border-radius: 16px;
+  color: black;
+  margin-right: 10px;
+}

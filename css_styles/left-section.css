@@ -1,0 +1,92 @@
+body{
+  margin: 0;
+}
+.container{
+  background-color: black;
+  height: 3000px;
+  display: grid;
+  flex-direction: row;
+  margin: 0;
+  grid-template-columns: 117px 2fr 1fr;
+}
+.left-section{
+  display: flex;
+  flex-direction: column;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 117px;
+  z-index: 100;
+  background-color: black;
+  border-color: rgb(140, 140, 140);;
+  border-right-style: solid;
+  border-right-width: 1px;
+  align-items: center;
+  justify-content: top;
+} 
+.x-icon-con,
+.home-icon-con,
+.search-icon-con,
+.notifications-icon-con,
+.messages-icon-con,
+.grok-icon-con,
+.followers-icon-con,
+.menu-icon-con,
+.add-post-icon-con,
+.user-icon-con{
+  width: 25px;
+  margin-bottom: 15px;
+}
+.x-icon,
+.home-icon,
+.search-icon,
+.notifications-icon,
+.messages-icon,
+.grok-icon,
+.followers-icon,
+.menu-icon,
+.add-post-icon,
+.user-icon{
+  height: 25px;
+  border-radius: 20px;
+}
+.x-icon-con{
+  height: 40px;
+  width: 43px;
+}
+.x-icon{
+  height: 40px;
+}
+.home-icon-con{
+  width: 30px;
+  height: 30px;
+}
+.home-icon{
+  height: 30px;
+  width: 30px;
+}
+.search-icon{
+  width: 30px;
+  object-fit: contain;
+}
+.search-icon-con{
+  height: 50px;
+  width: 30px;
+}
+.grok-icon-con{
+  height: 40px;
+  width: 40px;
+}
+.grok-icon{
+  height: 40px;
+  width: 40px;
+}
+.user-icon-con{
+  height: 40px;
+  width: 40px;
+}
+.user-icon{
+  height: 40px;
+  width: 40px;
+  object-fit: cover;
+}
